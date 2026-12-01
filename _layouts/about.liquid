@@ -66,20 +66,29 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
-    <!-- Services -->
-    {% if page.services %}
-      <h2>Services</h2>
-      <ul class="services">
-        {% for item in page.services %}
-          <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
-        {% endfor %}
-      </ul>
-    {% endif %}
-
-    <!-- Misc -->
-    {% if page.misc %}
-      <h2>Misc</h2>
-      <div class="misc">{{ page.misc | markdownify }}</div>
+    <!-- Services and Misc: short, so they sit side by side under one compact row -->
+    {% if page.services or page.misc %}
+      <div class="row about-extras">
+        {% if page.services %}
+          <div class="col-md-6">
+            <h3 class="extras-title">Services</h3>
+            {% for item in page.services %}
+              <p class="extras-line">
+                {{ item.role }}
+                {% for venue in item.venues %}
+                  <span class="badge venue-badge">{{ venue }}</span>
+                {% endfor %}
+              </p>
+            {% endfor %}
+          </div>
+        {% endif %}
+        {% if page.misc %}
+          <div class="col-md-6">
+            <h3 class="extras-title">Misc</h3>
+            <div class="extras-line">{{ page.misc | markdownify }}</div>
+          </div>
+        {% endif %}
+      </div>
     {% endif %}
 
     <!-- Social -->
