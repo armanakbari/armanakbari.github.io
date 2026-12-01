@@ -1464,3 +1464,42 @@ ninja-keys::part(ninja-input-wrapper) {
   padding-bottom: 0.4rem;
   margin-bottom: 1rem;
 }
+
+// Services and Misc on the about page: two compact columns instead of two full-width sections
+.about-extras {
+  margin-top: 2rem;
+
+  .extras-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.35rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .extras-line {
+    margin-bottom: 1rem;
+
+    p {
+      margin-bottom: 0;
+    }
+  }
+
+  .venue-badge {
+    background-color: var(--global-theme-color);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-left: 0.2rem;
+  }
+
+  .nowrap {
+    white-space: nowrap;
+  }
+
+  .inline-icon {
+    height: 1.2em;
+    width: auto;
+    vertical-align: -0.2em;
+  }
+}
