@@ -17,7 +17,7 @@ ninja.data = [{
             window.location.href = "/publications/";
           },
         },{id: "news-i-am-starting-my-phd-at-northeastern-university",
-          title: 'I am starting my PhD at Northeastern University.',
+          title: 'I am starting my PhD at  Northeastern University.',
           description: "",
           section: "News",},{id: "news-our-paper-vote-vision-language-action-optimization-with-trajectory-ensemble-voting-was-accepted-at-icann-2026",
           title: 'Our paper VOTE: Vision-Language-Action Optimization with Trajectory Ensemble Voting was accepted at ICANN...',
