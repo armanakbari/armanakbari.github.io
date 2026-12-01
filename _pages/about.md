@@ -19,7 +19,7 @@ services:
   - "**Conference Reviewer:** ICLR, NeurIPS, CVPR"
 
 misc: >
-  Outside of work, I enjoy playing the violin, traveling, and staying active in the gym.
+  Outside of work, I enjoy playing the violin <img src="/assets/img/violin.svg" alt="violin" style="height: 1.2em; width: auto; vertical-align: -0.2em;">, traveling, and staying active in the gym.
 ---
 
 I am a PhD candidate in Computer Engineering at <img src="{{ '/assets/img/northeastern_logo.svg' | relative_url }}" alt="Northeastern University logo" style="height: 1.05em; width: auto; vertical-align: -0.12em;"> [Northeastern University](https://www.northeastern.edu), co-advised by [Prof. Yanzhi Wang](https://coe.northeastern.edu/people/wang-yanzhi/) and [Prof. Xuan Zhang](https://coe.northeastern.edu/people/zhang-xuan-silvia/). I earned my M.S. in Computer Engineering from Northeastern University in 2026 and my B.Sc. in Computer Science from the [University of Tehran](https://ut.ac.ir/en) in 2024.
