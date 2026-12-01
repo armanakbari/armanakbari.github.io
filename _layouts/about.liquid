@@ -66,6 +66,22 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Services -->
+    {% if page.services %}
+      <h2>Services</h2>
+      <ul class="services">
+        {% for item in page.services %}
+          <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    <!-- Misc -->
+    {% if page.misc %}
+      <h2>Misc</h2>
+      <div class="misc">{{ page.misc | markdownify }}</div>
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">

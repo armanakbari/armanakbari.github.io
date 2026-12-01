@@ -14,9 +14,15 @@ profile:
 news: true
 selected_papers: true
 social: true
+
+services:
+  - "**Conference Reviewer:** ICLR, NeurIPS, CVPR"
+
+misc: >
+  Outside of work, I enjoy playing the violin, traveling, and staying active in the gym.
 ---
 
-I am a PhD candidate in Computer Engineering at [Northeastern University](https://www.northeastern.edu), co-advised by [Prof. Yanzhi Wang](https://coe.northeastern.edu/people/wang-yanzhi/) and [Prof. Xuan Zhang](https://coe.northeastern.edu/people/zhang-xuan-silvia/). I earned my M.S. in Computer Engineering from Northeastern University in 2026 and my B.Sc. in Computer Science from the [University of Tehran](https://ut.ac.ir/en) in 2024.
+I am a PhD candidate in Computer Engineering at <img src="{{ '/assets/img/northeastern_logo.svg' | relative_url }}" alt="Northeastern University logo" style="height: 1.05em; width: auto; vertical-align: -0.12em;"> [Northeastern University](https://www.northeastern.edu), co-advised by [Prof. Yanzhi Wang](https://coe.northeastern.edu/people/wang-yanzhi/) and [Prof. Xuan Zhang](https://coe.northeastern.edu/people/zhang-xuan-silvia/). I earned my M.S. in Computer Engineering from Northeastern University in 2026 and my B.Sc. in Computer Science from the [University of Tehran](https://ut.ac.ir/en) in 2024.
 
 My research spans two directions:
 - **Efficient Physical AI** — world action models and vision-language-action (VLA) models, with a focus on making them efficient enough for real-time, real-world deployment. I have hands-on experience across different platforms, including humanoids (Unitree G1, AgiBot) and robotic arms (UR3).

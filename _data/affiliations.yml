@@ -1,0 +1,5 @@
+# Organizations that can be credited on a publication with `work_done_at = {key}` in papers.bib
+roboforce:
+  name: RoboForce
+  url: https://www.roboforce.ai/
+  logo: /assets/img/roboforce_logo.png
