@@ -1465,7 +1465,7 @@ ninja-keys::part(ninja-input-wrapper) {
   margin-bottom: 1rem;
 }
 
-// Services and Misc on the about page: two compact columns instead of two full-width sections
+// Professional Services and Misc on the about page: two compact stacked sections
 .about-extras {
   margin-top: 2rem;
 
@@ -1483,14 +1483,6 @@ ninja-keys::part(ninja-input-wrapper) {
     p {
       margin-bottom: 0;
     }
-  }
-
-  .venue-badge {
-    background-color: var(--global-theme-color);
-    color: #fff;
-    font-size: 0.8rem;
-    font-weight: 500;
-    margin-left: 0.2rem;
   }
 
   .nowrap {

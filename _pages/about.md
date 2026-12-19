@@ -17,7 +17,7 @@ social: true
 
 services:
   - role: Conference Reviewer
-    venues: [ICLR, NeurIPS, CVPR]
+    venues: [ICLR 2026, ICML 2026, NeurIPS 2026, ICLR 2027, CVPR 2027]
 
 misc: >
   Outside of work, I enjoy playing the <span class="nowrap">violin <img class="inline-icon" src="/assets/img/violin.svg" alt="violin">,</span> <span class="nowrap">traveling <img class="inline-icon" src="/assets/img/plane.svg" alt="airplane">,</span> and staying active in the <span class="nowrap">gym <img class="inline-icon" src="/assets/img/weightlifter.svg" alt="weightlifting">.</span>
